@@ -1,12 +1,12 @@
 module github.com/jscarfy/vuln-watch
 
-go 1.24.0
+go 1.25.0
 
 require gopkg.in/yaml.v3 v3.0.1
 
 require (
 	github.com/spf13/viper v1.21.0
-	golang.org/x/mod v0.31.0
+	golang.org/x/mod v0.34.0
 )
 
 require (
